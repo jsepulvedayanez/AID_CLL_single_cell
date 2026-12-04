@@ -49,7 +49,7 @@ plot_pathways <- function(df, title, subtitle, n_dx, n_ref) {
               vjust = 1.2, size = 3.4, inherit.aes = FALSE, fontface = "italic") +
     facet_wrap(~ pathway, scales = "free_y") +
     scale_fill_manual(values = pal) +
-    labs(x = NULL, y = "Module score (z)", fill = NULL,
+    labs(x = NULL, y = "Module score", fill = NULL,
          title = title, subtitle = subtitle) +
     theme_classic(base_size = 13) +
     theme(legend.position = "none",

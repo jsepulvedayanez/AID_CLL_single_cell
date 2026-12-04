@@ -55,7 +55,7 @@ g <- ggplot(long, aes(x = status, y = score, fill = status)) +
             vjust = 1.2, size = 3.4, inherit.aes = FALSE, fontface = "italic") +
   facet_wrap(~ pathway, scales = "free_y") +
   scale_fill_manual(values = pal) +
-  labs(x = NULL, y = "Module score (z)", fill = NULL,
+  labs(x = NULL, y = "Module score", fill = NULL,
        title = "Vías en células B tumorales: Diagnóstico vs Refractario",
        subtitle = "Violín + caja. Mediana: rombo ▾ con valor encima. n = 8.521 Dx / 433 Ref") +
   theme_classic(base_size = 13) +
